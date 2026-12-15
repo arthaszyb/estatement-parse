@@ -16,7 +16,7 @@ A Python application for parsing and processing bank statements from PDF files.
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/estatement-parse.git
+git clone https://github.com/arthaszyb/estatement-parse.git
 cd estatement-parse
 ```
 
